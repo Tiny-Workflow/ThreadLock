@@ -1,0 +1,5 @@
+const toggle=document.querySelector('.mobile-toggle'),links=document.querySelector('.navlinks');if(toggle&&links)toggle.addEventListener('click',()=>{links.classList.toggle('open');toggle.setAttribute('aria-expanded',links.classList.contains('open'))});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().getFullYear());
+const demoBtn=document.querySelector('[data-demo-refresh]');if(demoBtn)demoBtn.addEventListener('click',()=>{const t=document.querySelector('[data-demo-time]');if(t)t.textContent='Updated just now · simulated data';});
+const contact=document.querySelector('[data-contact-form]');if(contact)contact.addEventListener('submit',e=>{e.preventDefault();const out=document.querySelector('[data-form-message]');if(out)out.textContent='This is a front-end preview. Connect a secure form service or backend before accepting enquiries.';});
