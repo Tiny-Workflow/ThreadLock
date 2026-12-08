@@ -1,23 +1,25 @@
-# ThreadLock website
+# ThreadLock D2C storefront — Next.js starter
 
-A responsive multi-page static website concept for ThreadLock.
+This is the first storefront rebuild based on the uploaded static ThreadLock website.
 
-## Files
-- `index.html` — homepage
-- `technology.html` — six-layer concept architecture
-- `product.html` — product concept
-- `applications.html` — Care, Secure and Guardian applications
-- `research.html` — validation roadmap
-- `about.html` — company positioning
-- `contact.html` — front-end form preview (not connected)
-- `dashboard.html` — simulated dashboard (not connected to hardware/backend)
-- `assets/style.css`, `assets/main.js` — shared styling and interactions
+## Run locally
+1. Install Node.js 20 or newer.
+2. In this folder, run `npm install`.
+3. Run `npm run dev`.
+4. Open http://localhost:3000.
 
-## Preview locally
-Open `index.html` in a browser. For a local server, run `python -m http.server 8000` in this directory.
+## Flat folder layout
+All files sit in this one folder (no subfolders). Files named like `app__about__page.tsx` are copied into the `app/about/page.tsx` structure that Next.js needs by `setup.js`, which runs automatically on `npm run dev` / `build` / `start`. Edit the flat `app__*` files; the `app/` folder is regenerated from them.
 
-## Deploy to GitHub Pages
-Upload all files and the `assets` folder to the root of the `main` branch. In repository Settings → Pages, select Deploy from a branch, `main`, `/(root)`. Keep the repository's custom domain setting set to your verified ThreadLock domain.
+## Current scope
+- Premium minimal storefront visual system
+- Responsive homepage
+- Shop / pre-launch collection preview
+- About page
+- Responsibility page
+- Product concept cards and responsive layouts
 
-## Before launch
-Replace concept-stage copy with verified facts as development progresses. Connect a real contact form only through a secure provider/backend. The dashboard contains simulated values only. Do not use it for real tracking or emergency response. Add your verified contact details, team information, privacy policy and terms before public launch.
+## Important
+This is a frontend starter, not a live store. Product concepts, prices, stock and availability are placeholders. There is no working cart, payment processing, customer account, inventory database, shipping integration or order management yet. Connect a commerce backend (e.g. Shopify) before accepting orders.
+
+The original website described ThreadLock's smart-textile concept. This rebuild preserves that technology heritage as part of the brand story while shifting the main experience to premium clothing.
